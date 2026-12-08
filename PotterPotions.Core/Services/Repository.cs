@@ -15,17 +15,11 @@ namespace PotterPotions.Core.Services
     public class Repository
     {
 
-
-
         /// <summary>
         /// Gets the collection of saved potions that the user wants to make. This collection is used to generate the list of ingredients needed for those potions.
         /// </summary>
         public ObservableCollection<Potion> SavedPotionsToMake { get; } = new();
 
-        /// <summary>
-        /// Collection of items saved to the user's inventory. This collection is used to determine which ingredients the user already has and which ingredients they need to purchase for their potions.
-        /// </summary>
-        public ObservableCollection<CartItem> Inventory { get; } = new();
 
         /// <summary>
         /// "A list of all of the ingredients and their allocated prices that my app knows about in a general form"
@@ -42,7 +36,7 @@ namespace PotterPotions.Core.Services
         /// </summary>
         public int TotalCartPrice => ShoppingCart.Sum(item => item.Price);
 
-        public Repository(SQLService SqlService)
+        public Repository()
         {
 
 
@@ -129,24 +123,5 @@ namespace PotterPotions.Core.Services
             SavedPotionsToMake.Remove(potionToRemove);
         }
 
-
-
-        //Methods for Inventory
-        public void AddItemToInventory(CartItem newItem)
-        {
-            Inventory.Add(newItem);
-        }
-
-
-
-        //public event PropertyChangedEventHandler? PropertyChanged;
-
-        //protected void OnPropertyChanged(
-        //    [CallerMemberName] string? propertyName = null)
-        //{
-        //    PropertyChanged?.Invoke(
-        //        this,
-        //        new PropertyChangedEventArgs(propertyName));
-        //}
     }
 }
