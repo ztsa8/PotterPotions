@@ -103,7 +103,7 @@
               "RelativeDocumentMoniker": "PotterPotions.Tests\\RepositoryTests.cs",
               "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\RepositoryTests.cs",
               "RelativeToolTip": "PotterPotions.Tests\\RepositoryTests.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA0AAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T15:41:14.941Z",
               "EditorCaption": ""
@@ -118,8 +118,7 @@
               "RelativeToolTip": "PotterPotions.Core\\Models\\CartItem.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAgwBcAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T17:18:52.833Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T17:18:52.833Z"
             },
             {
               "$type": "Document",
@@ -131,8 +130,7 @@
               "RelativeToolTip": "PotterPotions.Core\\Models\\Ingredient.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T16:01:58.268Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T16:01:58.268Z"
             },
             {
               "$type": "Document",
@@ -144,8 +142,7 @@
               "RelativeToolTip": "PotterPotions.Core\\Models\\Potion.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAgwA4AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T16:15:47.084Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T16:15:47.084Z"
             },
             {
               "$type": "Document",
@@ -157,8 +154,7 @@
               "RelativeToolTip": "PotterPotions.Core\\Services\\APIService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T16:19:06.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T16:19:06.118Z"
             },
             {
               "$type": "Document",
@@ -170,8 +166,7 @@
               "RelativeToolTip": "PotterPotions.Core\\ViewModels\\ShopViewModel.cs",
               "ViewState": "AgIAAEIAAAAAAAAAAAAmwFAAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T16:40:36.867Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T16:40:36.867Z"
             },
             {
               "$type": "Document",
@@ -183,8 +178,7 @@
               "RelativeToolTip": "PotterPotions.Core\\Services\\SQLService.cs",
               "ViewState": "AgIAAEYAAAAAAAAAAAA2wFkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:49:30.976Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:49:30.976Z"
             },
             {
               "$type": "Document",
@@ -196,8 +190,7 @@
               "RelativeToolTip": "PotterPotions.Core\\Services\\Repository.cs",
               "ViewState": "AgIAAGIAAAAAAAAAAAAYwG0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:05:16.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:05:16.705Z"
             },
             {
               "$type": "Document",
@@ -221,8 +214,7 @@
               "RelativeToolTip": "PotterPotions.Core\\ViewModels\\SettingsViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T11:24:38.828Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T11:24:38.828Z"
             },
             {
               "$type": "Document",
