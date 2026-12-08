@@ -1,7 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using PotterPotions.Models;
-using PotterPotions.Services;
+using PotterPotions.Core.Models;
+using PotterPotions.Core.Services;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -12,7 +12,7 @@ using System.Windows.Input;
 
 
 
-namespace PotterPotions.ViewModels
+namespace PotterPotions.Core.ViewModels
 {
     public partial class PotionsViewModel : ObservableObject
 

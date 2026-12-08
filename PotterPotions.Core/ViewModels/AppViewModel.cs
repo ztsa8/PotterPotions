@@ -5,7 +5,7 @@ using System.Runtime.CompilerServices;
 using System.Text;
 using System.Windows.Input;
 
-namespace PotterPotions.ViewModels
+namespace PotterPotions.Core.ViewModels
 {
     public class AppViewModel : INotifyPropertyChanged
     {

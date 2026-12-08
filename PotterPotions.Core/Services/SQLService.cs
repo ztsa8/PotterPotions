@@ -1,5 +1,5 @@
 ﻿
-using PotterPotions.Models;
+using PotterPotions.Core.Models;
 using SQLite;
 using System;
 using System.Collections.Generic;
@@ -7,7 +7,7 @@ using System.Collections.ObjectModel;
 using System.Security.AccessControl;
 using System.Text;
 
-namespace PotterPotions.Services
+namespace PotterPotions.Core.Services
 {
 
     public class SQLService

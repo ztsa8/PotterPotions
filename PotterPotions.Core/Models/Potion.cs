@@ -8,7 +8,7 @@ using System.Text;
 using System.Collections.ObjectModel;
 
 
-namespace PotterPotions.Models
+namespace PotterPotions.Core.Models
 {
     public class Potion
     {

@@ -4,9 +4,9 @@ using System.ComponentModel;
 using System.ComponentModel.Design;
 using System.Runtime.CompilerServices;
 using System.Text;
-using PotterPotions.Services;
+using PotterPotions.Core.Services;
 
-namespace PotterPotions.ViewModels
+namespace PotterPotions.Core.ViewModels
 {
     public class PreferencesViewModel : INotifyPropertyChanged
     {

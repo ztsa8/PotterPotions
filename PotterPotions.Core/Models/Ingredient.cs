@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using SQLite;
 
-namespace PotterPotions.Models
+namespace PotterPotions.Core.Models
 {
     public class Ingredient
     {

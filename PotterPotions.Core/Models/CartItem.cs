@@ -7,7 +7,7 @@ using System.Runtime.InteropServices;
 using System.Text;
 using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace PotterPotions.Models
+namespace PotterPotions.Core.Models
 {
     public partial class CartItem: ObservableObject
     {

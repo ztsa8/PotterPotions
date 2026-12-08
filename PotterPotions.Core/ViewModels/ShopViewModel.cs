@@ -1,7 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using PotterPotions.Models;
-using PotterPotions.Services;
+using PotterPotions.Core.Models;
+using PotterPotions.Core.Services;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -14,7 +14,7 @@ using System.Text.RegularExpressions;
 
 
 
-namespace PotterPotions.ViewModels
+namespace PotterPotions.Core.ViewModels
 {
 
 
