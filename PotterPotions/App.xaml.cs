@@ -8,7 +8,7 @@ using SQLite;
 
 namespace PotterPotions
 {
-    public partial class App : Application, IRecipient<FontSizeChangedMessage>
+    public partial class App : Application, IRecipient<GlobalFontSizeChangedMessage>
     {
         public App(ISettingsService settingsService)
         {
@@ -16,7 +16,7 @@ namespace PotterPotions
 
             InitializeComponent();
             // 1. Set initial font size from the service
-            ApplyFontSize(settingsService.BaseFontSize);
+            ApplyFontSize(settingsService.GlobalFontSize);
 
             // 2. Register to receive live updates
             WeakReferenceMessenger.Default.Register<GlobalFontSizeChangedMessage>(this);
@@ -29,7 +29,7 @@ namespace PotterPotions
 
         public void Receive(GlobalFontSizeChangedMessage message)
         {
-            ApplyFontSize(message.Value);
+            ApplyFontSize(message.GlobalFontSize);
         }
 
         private void ApplyFontSize(double baseSize)

@@ -1,8 +1,9 @@
-﻿using System;
-using System.Threading.Tasks;
+﻿using Microsoft.Extensions.Logging;
+using PotterPotions.Core.Interfaces;
 using PotterPotions.Core.Services;
 using PotterPotions.Core.ViewModels;
-using Microsoft.Extensions.Logging;
+using System;
+using System.Threading.Tasks;
 
 namespace PotterPotions
 {
@@ -40,6 +41,7 @@ namespace PotterPotions
                 });
 
             builder.Services.AddSingleton<IPreferences>(Preferences.Default);
+            builder.Services.AddSingleton<ISettingsService, SettingsService>();
             builder.Services.AddSingleton<Repository>();
             builder.Services.AddSingleton<SQLService>();
             builder.Services.AddSingleton<APIService>();
