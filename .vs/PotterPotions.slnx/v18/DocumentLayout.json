@@ -3,47 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.core\\services\\settingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|solutionrelative:potterpotions.core\\services\\settingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.core\\viewmodels\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|solutionrelative:potterpotions.core\\viewmodels\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.core\\potterpotions.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|solutionrelative:potterpotions.core\\potterpotions.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.core\\potterpotions.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|solutionrelative:potterpotions.core\\potterpotions.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F729DE00-A3DC-4454-A064-002ECD265E05}|PotterPotions.Tests\\PotterPotions.Tests.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.tests\\potterpotions.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F729DE00-A3DC-4454-A064-002ECD265E05}|PotterPotions.Tests\\PotterPotions.Tests.csproj|solutionrelative:potterpotions.tests\\potterpotions.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F729DE00-A3DC-4454-A064-002ECD265E05}|PotterPotions.Tests\\PotterPotions.Tests.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.tests\\potterpotions.tests.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{F729DE00-A3DC-4454-A064-002ECD265E05}|PotterPotions.Tests\\PotterPotions.Tests.csproj|solutionrelative:potterpotions.tests\\potterpotions.tests.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\potterpotions.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\potterpotions.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F729DE00-A3DC-4454-A064-002ECD265E05}|PotterPotions.Tests\\PotterPotions.Tests.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F729DE00-A3DC-4454-A064-002ECD265E05}|PotterPotions.Tests\\PotterPotions.Tests.csproj|solutionrelative:potterpotions.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|solutionrelative:potterpotions.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\preferencespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\preferencespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\cartpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\cartpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\cartpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\cartpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\shoppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\shoppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\shoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\shoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\favouritespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\favouritespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\favouritespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\favouritespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -53,151 +62,180 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:960203781:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 47,
-          "SelectedChildIndex": 0,
-          "Children": [
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "SettingsService.cs",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\Services\\SettingsService.cs",
-              "RelativeDocumentMoniker": "PotterPotions.Core\\Services\\SettingsService.cs",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\Services\\SettingsService.cs",
-              "RelativeToolTip": "PotterPotions.Core\\Services\\SettingsService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:17:16.83Z",
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\App.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\App.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\App.xaml",
+              "RelativeToolTip": "PotterPotions\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:10:40.725Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SettingsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\ViewModels\\SettingsViewModel.cs",
-              "RelativeDocumentMoniker": "PotterPotions.Core\\ViewModels\\SettingsViewModel.cs",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\ViewModels\\SettingsViewModel.cs",
-              "RelativeToolTip": "PotterPotions.Core\\ViewModels\\SettingsViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "PotterPotions\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\AppShell.xaml.cs",
+              "RelativeToolTip": "PotterPotions\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T18:13:48.444Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Microsoft.Common.CurrentVersion.targets",
-              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ViewState": "AgIAAFIHAAAAAAAAAAAkwFIHAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-12-07T17:28:56.34Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "PotterPotions",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\PotterPotions.csproj",
-              "RelativeDocumentMoniker": "PotterPotions\\PotterPotions.csproj",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\PotterPotions.csproj",
-              "RelativeToolTip": "PotterPotions\\PotterPotions.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T17:16:29.809Z"
+              "WhenOpened": "2026-12-08T07:10:25.292Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "PotterPotions.Core.csproj",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
-              "RelativeDocumentMoniker": "PotterPotions.Core\\PotterPotions.Core.csproj",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
-              "RelativeToolTip": "PotterPotions.Core\\PotterPotions.Core.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T17:15:43.663Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PotterPotions.Tests.csproj",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "RelativeDocumentMoniker": "PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "RelativeToolTip": "PotterPotions.Tests\\PotterPotions.Tests.csproj",
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\AppShell.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\AppShell.xaml",
+              "RelativeToolTip": "PotterPotions\\AppShell.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T17:33:18.581Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:10:08.864Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "PotterPotions.Core",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
-              "RelativeDocumentMoniker": "PotterPotions.Core\\PotterPotions.Core.csproj",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
-              "RelativeToolTip": "PotterPotions.Core\\PotterPotions.Core.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T17:15:50.736Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PotterPotions.Tests",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "RelativeDocumentMoniker": "PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "RelativeToolTip": "PotterPotions.Tests\\PotterPotions.Tests.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-07T17:13:59.581Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UnitTest1.cs",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\UnitTest1.cs",
-              "RelativeDocumentMoniker": "PotterPotions.Tests\\UnitTest1.cs",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Tests\\UnitTest1.cs",
-              "RelativeToolTip": "PotterPotions.Tests\\UnitTest1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T17:07:56.33Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\Class1.cs",
-              "RelativeDocumentMoniker": "PotterPotions.Core\\Class1.cs",
-              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\Class1.cs",
-              "RelativeToolTip": "PotterPotions.Core\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:56:09.259Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\MauiProgram.cs",
               "RelativeDocumentMoniker": "PotterPotions\\MauiProgram.cs",
               "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\MauiProgram.cs",
               "RelativeToolTip": "PotterPotions\\MauiProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAABBAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:38:16.251Z"
+              "WhenOpened": "2026-12-08T07:09:05.354Z",
+              "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PreferencesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\PreferencesPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\PreferencesPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\PreferencesPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\PreferencesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:08:19.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\CartPage.xaml.cs",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\CartPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\CartPage.xaml.cs",
+              "RelativeToolTip": "PotterPotions\\Views\\CartPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T07:07:57.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\CartPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\CartPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\CartPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\CartPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:07:35.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShopPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\ShopPage.xaml.cs",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\ShopPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\ShopPage.xaml.cs",
+              "RelativeToolTip": "PotterPotions\\Views\\ShopPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T07:06:42.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShopPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\ShopPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\ShopPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\ShopPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\ShopPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:06:21.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FavouritesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\FavouritesPage.xaml.cs",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\FavouritesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\FavouritesPage.xaml.cs",
+              "RelativeToolTip": "PotterPotions\\Views\\FavouritesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T07:05:53.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FavouritesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\FavouritesPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\FavouritesPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\FavouritesPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\FavouritesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:03:36.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "PotterPotions\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T06:45:35.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\MainPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T06:39:42.143Z",
+              "EditorCaption": ""
             }
           ]
         }

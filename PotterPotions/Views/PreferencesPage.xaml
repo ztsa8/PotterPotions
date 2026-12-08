@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:viewmodel="clr-namespace:HarryPotterPotions.ViewModels"
-             x:Class="HarryPotterPotions.Views.PreferencesPage"
+             xmlns:viewmodel="clr-namespace:HarryPotterPotions.Core.ViewModels"
+             x:Class="HarryPotterPotions.Core.Views.PreferencesPage"
              x:DataType="viewmodel:AppViewModel"
              Title="User Preferences">
     <ScrollView>

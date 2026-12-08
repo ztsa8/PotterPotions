@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:Models="clr-namespace:HarryPotterPotions.Models"
-             xmlns:ViewModels="clr-namespace:HarryPotterPotions.ViewModels"
+             xmlns:Models="clr-namespace:HarryPotterPotions.Core.Models"
+             xmlns:ViewModels="clr-namespace:HarryPotterPotions.Core.ViewModels"
              x:Name="ThisMainPage"
              x:Class="HarryPotterPotions.Views.MainPage"
              x:DataType="ViewModels:PotionsViewModel"
@@ -33,23 +33,15 @@
                                 </Label.GestureRecognizers>
                             </Label>
 
-                            <!--<Button
-                                Text="Select"
-                                Command="{Binding Source={x:Reference MainPage}, Path=BindingContext.SetSelectedPotionCommand}"
-                                CommandParameter="{Binding .}" />-->
-
-                            <!--<Label Text="{Binding Ingredients}" />-->
-
                         </VerticalStackLayout>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
             </CollectionView>
 
-            <!--<Button Text="Add Potion to Saved Potions" Command="{Binding ButtonAddPotionCommand}" />-->
             <Border Stroke="{StaticResource Gold}"
-        StrokeThickness="2"
-        Padding="10"
-        BackgroundColor="{StaticResource Gold}">
+                StrokeThickness="2"
+                Padding="10"
+                BackgroundColor="{StaticResource Gold}">    
 
                 <!-- Optional: Add rounded corners -->
                 <Border.StrokeShape>

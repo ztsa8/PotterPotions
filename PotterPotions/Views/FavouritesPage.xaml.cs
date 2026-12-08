@@ -1,5 +1,5 @@
 using Microsoft.Maui.Controls;
-using HarryPotterPotions.ViewModels;
+using HarryPotterPotions.Core.ViewModels;
 using System.Collections.ObjectModel;
 
 

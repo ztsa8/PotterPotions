@@ -1,6 +1,6 @@
-using HarryPotterPotions.Models;
-using HarryPotterPotions.Services;
-using HarryPotterPotions.ViewModels;
+using HarryPotterPotions.Core.Models;
+using HarryPotterPotions.Core.Services;
+using HarryPotterPotions.Core.ViewModels;
 
 namespace HarryPotterPotions.Views;
 

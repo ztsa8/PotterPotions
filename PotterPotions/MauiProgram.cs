@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Threading.Tasks;
-using HarryPotterPotions.Services;
-using HarryPotterPotions.ViewModels;
+using HarryPotterPotions.Core.Services;
+using HarryPotterPotions.Core.ViewModels;
 using Microsoft.Extensions.Logging;
 
 namespace HarryPotterPotions

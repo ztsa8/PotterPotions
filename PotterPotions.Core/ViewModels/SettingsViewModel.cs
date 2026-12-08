@@ -12,7 +12,7 @@ namespace HarryPotterPotions.Core.ViewModels
     {
         private readonly IPreferences _preferences;
 
-        private const string GlobalFontSize = "GlobalFontSize”;
+        private string GlobalFontSize = "GlobalFontSize";
 
         private const string NotificationsKey = "enable_notifications";
 
@@ -50,4 +50,5 @@ namespace HarryPotterPotions.Core.ViewModels
             _preferences.Remove(NotificationsKey);
             IsNotificationsEnabled = true;
         }
+    }
 }
