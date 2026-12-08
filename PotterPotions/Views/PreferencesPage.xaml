@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodel="clr-namespace:HarryPotterPotions.ViewModels"
+             x:Class="HarryPotterPotions.Views.PreferencesPage"
+             x:DataType="viewmodel:AppViewModel"
+             Title="User Preferences">
+    <ScrollView>
+        <VerticalStackLayout VerticalOptions="Center" Margin="20">
+            <!-- Sample Label whose font size changes -->
+            <Label Text="Drag the slider to change font size"
+               FontSize="{Binding GlobalFontSize}"
+               HorizontalOptions="Center"
+               VerticalOptions="Center" />
+
+            <!-- Slider bound to the same FontSize property -->
+            <Slider Minimum="10"
+                Maximum="20"
+                    WidthRequest="300"
+                Value="{Binding GlobalFontSize, Mode=TwoWay}"/>
+
+            <!-- Display the current font size value -->
+            <Label Text="{Binding GlobalFontSize}"
+               HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>

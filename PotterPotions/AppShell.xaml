@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="HarryPotterPotions.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:HarryPotterPotions"
+    xmlns:views="clr-namespace:HarryPotterPotions.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="HarryPotterPotions">
+
+    
+
+    <TabBar>
+        <Tab Title="Search" Shell.FlyoutHeight="200">
+            <ShellContent
+                Title="Search"
+                ContentTemplate="{DataTemplate views:MainPage}"
+                Route="MainPage" />
+        </Tab>
+        <Tab Title="Saved">
+            <ShellContent
+                Title="Saved Potions"
+                ContentTemplate="{DataTemplate views:FavouritesPage}"
+                Route="FavouritesPage" />
+        </Tab>
+        <Tab Title="Shop">
+            <ShellContent
+                Title="Shop"
+                ContentTemplate="{DataTemplate views:ShopPage}"
+                Route="ShopPage" />
+        </Tab>
+        <Tab Title="Cart">
+            <ShellContent
+                Title="Cart"
+                ContentTemplate="{DataTemplate views:CartPage}"
+                Route="CartPage" />
+        </Tab>
+        <Tab Title="Preferences">
+            <ShellContent
+                Title="Preferences"
+                ContentTemplate="{DataTemplate views:PreferencesPage}"
+                Route="PreferencePage" />
+        </Tab>
+    </TabBar>
+
+    <!--<ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate views:MainPage}"
+        Route="MainPage" />
+    <ShellContent
+        Title="Shopping List"
+        ContentTemplate="{DataTemplate views:ShoppingListPage}"
+        Route="ShoppingList" />
+    <ShellContent
+        Title="Ingredient Inventory"
+        ContentTemplate="{DataTemplate views:IngredientInventoryPage}"
+        Route="IngredientInventory" />
+    <ShellContent
+    Title="User Preferences"
+    ContentTemplate="{DataTemplate views:PreferencesPage}"
+    Route="UserPreferences" />-->
+
+</Shell>

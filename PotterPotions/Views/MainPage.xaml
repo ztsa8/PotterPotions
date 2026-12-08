@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:Models="clr-namespace:HarryPotterPotions.Models"
+             xmlns:ViewModels="clr-namespace:HarryPotterPotions.ViewModels"
+             x:Name="ThisMainPage"
+             x:Class="HarryPotterPotions.Views.MainPage"
+             x:DataType="ViewModels:PotionsViewModel"
+             Title="Search Potions">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Entry Text="{Binding SearchParam}" Placeholder="Enter search term here"/>
+
+            <Button x:Name="ButtonSearch" Text="Search" Command="{Binding SearchPotionsCommand}" Style="{StaticResource GreenButton}" WidthRequest="200"/>
+            <Label Text="Your Search Results" Style="{StaticResource Headline}"/>
+            <Label Text="Double tap on a search result to save" FontSize="Subtitle" HorizontalOptions="Center"/>
+            <CollectionView ItemsSource="{Binding PotionSearchResults}">
+                <CollectionView.EmptyView>
+                    <Label Text="No search results." />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="Models:Potion">
+                        <VerticalStackLayout>
+                            <Label
+                                Text="{Binding Name}">
+                                <Label.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding Source={x:Reference ThisMainPage}, Path=BindingContext.AddPotionCommand}"
+                                                          CommandParameter="{Binding .}"
+                                      NumberOfTapsRequired="2" />
+                                </Label.GestureRecognizers>
+                            </Label>
+
+                            <!--<Button
+                                Text="Select"
+                                Command="{Binding Source={x:Reference MainPage}, Path=BindingContext.SetSelectedPotionCommand}"
+                                CommandParameter="{Binding .}" />-->
+
+                            <!--<Label Text="{Binding Ingredients}" />-->
+
+                        </VerticalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <!--<Button Text="Add Potion to Saved Potions" Command="{Binding ButtonAddPotionCommand}" />-->
+            <Border Stroke="{StaticResource Gold}"
+        StrokeThickness="2"
+        Padding="10"
+        BackgroundColor="{StaticResource Gold}">
+
+                <!-- Optional: Add rounded corners -->
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10" />
+                </Border.StrokeShape>
+                <Grid RowDefinitions="50,*" ColumnDefinitions="*">
+                    <Label Text="Saved Potion Recipes" Grid.Row="0" Grid.Column="0" Style="{StaticResource SubHeadline}"/>
+                    <CollectionView ItemsSource="{Binding SavedPotionsToMake}" Grid.Row="1" Grid.Column="0" Margin="10">
+                        <CollectionView.EmptyView>
+                            <Label Text="No saved potions." />
+                        </CollectionView.EmptyView>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate x:DataType="Models:Potion">
+
+                                <Grid RowDefinitions="*"
+                              ColumnDefinitions="*,100"
+                              RowSpacing="10"
+                              ColumnSpacing="10">
+                                    <Label Text="{Binding Name}" Grid.Row="0" Grid.Column="0"/>
+                                    <Button Text="Delete" Command="{Binding Source={x:Reference ThisMainPage}, Path=BindingContext.DeletePotionCommand}" CommandParameter="{Binding .}" BackgroundColor="{StaticResource BrightRed}" Grid.Row="0" Grid.Column="1" />
+                                </Grid>
+
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </Grid>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

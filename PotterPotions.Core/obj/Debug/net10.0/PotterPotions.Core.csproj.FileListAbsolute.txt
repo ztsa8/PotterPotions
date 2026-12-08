@@ -1,0 +1,4 @@
+C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Core\obj\Debug\net10.0\PotterPotions.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Core\obj\Debug\net10.0\PotterPotions.Core.AssemblyInfoInputs.cache
+C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Core\obj\Debug\net10.0\PotterPotions.Core.AssemblyInfo.cs
+C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Core\obj\Debug\net10.0\PotterPotions.Core.csproj.CoreCompileInputs.cache

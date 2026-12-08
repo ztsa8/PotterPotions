@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PotterPotions.Core/PotterPotions.Core.csproj" Id="6d1faab6-4819-46b4-9d30-bd6cb2dc4201" />
+  <Project Path="PotterPotions.Tests/PotterPotions.Tests.csproj" Id="f729de00-a3dc-4454-a064-002ecd265e05" />
+  <Project Path="PotterPotions/PotterPotions.csproj" />
+</Solution>
