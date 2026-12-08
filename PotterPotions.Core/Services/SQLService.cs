@@ -26,13 +26,6 @@ namespace PotterPotions.Core.Services
                         Environment.SpecialFolder.LocalApplicationData), "items.db"
                     );
 
-//#if DEBUG
-//                // Delete the existing database on every debug launch
-//                if (File.Exists(databasePath))
-//                {
-//                    File.Delete(databasePath);
-//                }
-//#endif
 
                 //pass in database path
                 _connection = new SQLiteAsyncConnection(databasePath);
@@ -158,10 +151,10 @@ namespace PotterPotions.Core.Services
         //new methods
 
 
-        public async Task InsertCartItemAsync(string ingredientName, int ingredientPrice)
+        public async Task InsertOrUpdateShoppingCartItem(string ingredientName, int ingredientPrice)
         {
             await InitAsync();
-            CartItem cartItem = await GetCartItemAsync(ingredientName);
+            CartItem? cartItem = await GetCartItemAsync(ingredientName);
             if (cartItem is null)
             {
                 // create new cart item then add it

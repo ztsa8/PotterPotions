@@ -78,11 +78,50 @@ namespace PotterPotions.Core.Services
             else
             {
                 string ingredientName = ingredient.Name;
-                int ingredientPrice = ingredient.IngredientPrice;
+                int ingredientPrice = ingredient.Price;
                 CartItem newCartItem = new CartItem(ingredientName, 1, ingredientPrice);
                 ShoppingCart.Add(newCartItem);
             }
         }
+
+
+        public void AddOrUpdateShoppingCartItem(Ingredient ingredient)
+        {
+            // will return null if there is no matching item
+            CartItem? item = FindShoppingCartItemIfExists(ingredient.Name);
+
+
+            // if item is not null there is an item already, so we just want to increment
+            if (item is not null)
+            {
+                IncrementShoppingCartItem(item);
+            }
+            else
+            {
+                // there is no item for that ingredient yet, so we can create a new one
+                CartItem newItem = new CartItem(ingredient.Name, 1, ingredient.Price);
+                AddItemToShoppingCart(newItem);
+            }
+        }
+
+        private CartItem? FindShoppingCartItemIfExists(string ingredientName)
+        {
+            // will return null if nothing is found that's why the return value is CartItem?
+            CartItem cartItem = ShoppingCart.FirstOrDefault(cartItem => cartItem.IngredientName == ingredientName);
+            return cartItem;
+        }
+
+        public void AddItemToShoppingCart(CartItem newCartItem)
+        {
+            ShoppingCart.Add(newCartItem);        
+        }
+
+        public void IncrementShoppingCartItem(CartItem item)
+        {
+            item.Quantity++;
+        }
+
+
 
         public void RemoveItemFromShoppingCart(CartItem item)
         {

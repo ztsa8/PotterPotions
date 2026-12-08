@@ -12,7 +12,7 @@ namespace PotterPotions.Core.Models
 {
     public class Potion
     {
-
+        [PrimaryKey, AutoIncrement]
         public string Id { get; set; } = String.Empty;
         public string Name { get; set; } = String.Empty;
         public string Ingredients { get; set; } = String.Empty;
@@ -27,9 +27,8 @@ namespace PotterPotions.Core.Models
         {
         }   
 
-        public Potion(string id, string name, string ingredients)
+        public Potion(string name, string ingredients)
         {
-            Id = id;
             Name = name;
             Ingredients = ingredients;
         }

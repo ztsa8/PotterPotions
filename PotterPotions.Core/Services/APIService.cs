@@ -46,13 +46,12 @@ namespace PotterPotions.Core.Services
 
             foreach (JsonNode? potionData in potionsData)
             {
-                string ID = potionData?["id"].ToString();
+                //string ID = potionData?["id"].ToString();
                 string Name = potionData?["attributes"]["name"]?.ToString();
                 string Ingredients = potionData?["attributes"]["ingredients"]?.ToString();
 
                 Potion potion = new Potion
                 {
-                    Id = ID,
                     Name = Name,
                     Ingredients = Ingredients
                 };

@@ -77,7 +77,7 @@ namespace PotterPotions.Core.ViewModels
         [RelayCommand]
         public async Task AddItemToShoppingCart(Ingredient ingredient)
         {
-            await _sqlService.InsertCartItemAsync(ingredient.Name, ingredient.IngredientPrice);
+            await _sqlService.InsertOrUpdateShoppingCartItem(ingredient.Name, ingredient.Price);
             _repository.AddItemToShoppingCart(ingredient);
         }
 

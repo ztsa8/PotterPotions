@@ -1,6 +1,6 @@
 ﻿namespace PotterPotions.Tests
 {
-    public class UnitTest1
+    public class RepositoryTests
     {
         [Fact]
         public void Test1()

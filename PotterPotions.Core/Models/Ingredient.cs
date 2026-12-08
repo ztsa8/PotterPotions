@@ -12,7 +12,7 @@ namespace PotterPotions.Core.Models
         public int ID { get; set; }
         public string Name { get; set; }
 
-        public int IngredientPrice { get; set; }
+        public int Price { get; set; }
 
         public Ingredient(string name)
         {
@@ -22,7 +22,7 @@ namespace PotterPotions.Core.Models
         public Ingredient(string name, int marketPrice)
         {
             Name = name;
-            IngredientPrice = marketPrice;
+            Price = marketPrice;
         }
 
     }
