@@ -3,13 +3,13 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:viewmodel="clr-namespace:PotterPotions.Core.ViewModels;assembly=PotterPotions.Core"
              x:Class="PotterPotions.Views.PreferencesPage"
-             x:DataType="viewmodel:AppViewModel"
+             x:DataType="viewmodel:SettingsViewModel"
              Title="User Preferences">
     <ScrollView>
         <VerticalStackLayout VerticalOptions="Center" Margin="20">
             <!-- Sample Label whose font size changes -->
             <Label Text="Drag the slider to change font size"
-               FontSize="{Binding GlobalFontSize}"
+               FontSize="{Binding Settings.GlobalFontSize}"
                HorizontalOptions="Center"
                VerticalOptions="Center" />
 
@@ -17,11 +17,12 @@
             <Slider Minimum="10"
                 Maximum="20"
                     WidthRequest="300"
-                Value="{Binding GlobalFontSize, Mode=TwoWay}"/>
+                Value="{Binding Settings.GlobalFontSize, Mode=TwoWay}"/>
 
             <!-- Display the current font size value -->
-            <Label Text="{Binding GlobalFontSize}"
-               HorizontalOptions="Center" />
+            <Label Text="{Binding Settings.GlobalFontSize}"
+               HorizontalOptions="Center"
+               FontSize="{Binding Settings.GlobalFontSize}"/>
         </VerticalStackLayout>
     </ScrollView>
     

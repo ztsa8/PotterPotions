@@ -49,6 +49,7 @@ namespace PotterPotions
             builder.Services.AddTransient<ShopViewModel>();
             builder.Services.AddTransient<CartViewModel>();
             builder.Services.AddTransient<FavouritesViewModel>();
+            builder.Services.AddTransient<SettingsViewModel>();
             builder.Services.AddSingleton<AppViewModel>();
 #if DEBUG
             builder.Logging.AddDebug();

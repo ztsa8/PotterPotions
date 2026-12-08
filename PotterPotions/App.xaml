@@ -9,33 +9,33 @@
                 <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
                 <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
             </ResourceDictionary.MergedDictionaries>
-            <x:Double x:Key="GlobalFontSize">10</x:Double>
+            <x:Double x:Key="AppFontSize">10</x:Double>
             
             <Style TargetType="Label">
                 <Setter
             Property="FontSize"
-            Value="{DynamicResource GlobalFontSize}" />
+            Value="{DynamicResource AppFontSize}" />
                 <Setter Property="FontFamily" Value="Texturina"/>
             </Style>
 
             <Style TargetType="Button">
                 <Setter
             Property="FontSize"
-            Value="{DynamicResource GlobalFontSize}" />
+            Value="{DynamicResource AppFontSize}" />
                 <Setter Property="FontFamily" Value="Texturina"/>
             </Style>
 
             <Style TargetType="Entry">
                 <Setter
             Property="FontSize"
-            Value="{DynamicResource GlobalFontSize}" />
+            Value="{DynamicResource AppFontSize}" />
                 <Setter Property="FontFamily" Value="Texturina"/>
             </Style>
 
             <Style TargetType="Button" x:Key="GreenButton">
                 <Setter
                     Property="FontSize"
-                    Value="{DynamicResource GlobalFontSize}" /> 
+                    Value="{DynamicResource AppFontSize}" /> 
                 <Setter Property="FontFamily" Value="Texturina"/>
                 <Setter Property="TextColor" Value="#efeee9" />
                 <Setter Property="BackgroundColor" Value="#1A472A" />

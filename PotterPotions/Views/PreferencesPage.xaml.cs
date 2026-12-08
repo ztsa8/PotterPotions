@@ -7,7 +7,7 @@ namespace PotterPotions.Views;
 
 public partial class PreferencesPage : ContentPage
 {
-	public PreferencesPage(AppViewModel appVM)
+	public PreferencesPage(SettingsViewModel appVM)
 	{
 		InitializeComponent();
 		BindingContext = appVM;

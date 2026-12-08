@@ -7,7 +7,6 @@ namespace PotterPotions.Core.Interfaces
 {
     public interface ISettingsService
     {
-
         double GlobalFontSize { get; set; }
 
     }

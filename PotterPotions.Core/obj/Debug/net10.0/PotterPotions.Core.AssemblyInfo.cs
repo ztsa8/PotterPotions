@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PotterPotions.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c78e6e91fbb6c80768e9acd9d14926408c50b571")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72d78cc0e4edc3a53b7ba0c00f1d589bb331d7c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("PotterPotions.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PotterPotions.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
