@@ -1,32 +1,50 @@
-﻿using PotterPotions.Core.Services;
-using PotterPotions.Core.ViewModels;
+﻿using CommunityToolkit.Mvvm.Messaging;
 using Microsoft.Extensions.DependencyInjection;
+using PotterPotions.Core.Interfaces;
+using PotterPotions.Core.Messages;
+using PotterPotions.Core.Services;
+using PotterPotions.Core.ViewModels;
 using SQLite;
 
 namespace PotterPotions
 {
-    public partial class App : Application
+    public partial class App : Application, IRecipient<FontSizeChangedMessage>
     {
-
-        
-
-        public App()
+        public App(ISettingsService settingsService)
         {
-            AppDomain.CurrentDomain.UnhandledException += (sender, args) => {
-                System.Diagnostics.Debug.WriteLine($"Crash: {((Exception)args.ExceptionObject).Message}");
-                System.Diagnostics.Debug.WriteLine($"Inner: {((Exception)args.ExceptionObject).InnerException}");
-            };
+
+
             InitializeComponent();
-            double globalFontSize = Preferences.Default.Get("GlobalFontSize", (double)14d);
-            Application.Current!.Resources["GlobalFontSize"] = globalFontSize;
+            // 1. Set initial font size from the service
+            ApplyFontSize(settingsService.BaseFontSize);
+
+            // 2. Register to receive live updates
+            WeakReferenceMessenger.Default.Register<GlobalFontSizeChangedMessage>(this);
+            
+
+            //double globalFontSize = Preferences.Default.Get("GlobalFontSize", (double)14d);
+            //Application.Current!.Resources["GlobalFontSize"] = globalFontSize;
+
         }
 
-        //this is for testing purposes
-        bool hasValue = Preferences.Default.ContainsKey("GlobalFontSize");
+        public void Receive(GlobalFontSizeChangedMessage message)
+        {
+            ApplyFontSize(message.Value);
+        }
+
+        private void ApplyFontSize(double baseSize)
+        {
+            MainThread.BeginInvokeOnMainThread(() =>
+            {
+                Resources["AppFontSize"] = baseSize;
+                Resources["HeaderFontSize"] = baseSize * 1.5;
+            });
+        }
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
             return new Window(new AppShell());
         }
+
     }
 }
