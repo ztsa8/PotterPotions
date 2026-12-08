@@ -1,8 +1,8 @@
-namespace HarryPotterPotions.Views;
-using HarryPotterPotions.Core.Services;
-using HarryPotterPotions.Core.Models;
+namespace PotterPotions.Views;
+using PotterPotions.Core.Services;
+using PotterPotions.Core.Models;
 using System.Collections.ObjectModel;
-using HarryPotterPotions.Core.ViewModels;
+using PotterPotions.Core.ViewModels;
 using Microsoft.Maui.Controls;
 
 public partial class CartPage : ContentPage

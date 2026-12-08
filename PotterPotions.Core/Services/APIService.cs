@@ -1,4 +1,4 @@
-﻿using HarryPotterPotions.Models;
+﻿using PotterPotions.Models;
 using System;
 using System.Collections.Generic;
 using System.Text.Json;
@@ -6,7 +6,7 @@ using System.Net.Http;
 using System.Text;
 using System.Text.Json.Nodes;
 
-namespace HarryPotterPotions.Services
+namespace PotterPotions.Services
 {
     public class APIService
     {

@@ -1,9 +1,9 @@
-﻿using HarryPotterPotions.Core.Models;
-using HarryPotterPotions.Core.Services;
+﻿using PotterPotions.Core.Models;
+using PotterPotions.Core.Services;
 using System.Collections.ObjectModel;
-using HarryPotterPotions.Core.ViewModels;
+using PotterPotions.Core.ViewModels;
 
-namespace HarryPotterPotions.Views
+namespace PotterPotions.Views
 {
     public partial class MainPage : ContentPage
     {

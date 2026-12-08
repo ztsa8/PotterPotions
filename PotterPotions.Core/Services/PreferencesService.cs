@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace HarryPotterPotions.Core.Services
+namespace PotterPotions.Core.Services
 {
     internal class PreferencesService
     {

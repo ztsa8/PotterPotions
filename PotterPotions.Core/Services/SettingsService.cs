@@ -1,9 +1,9 @@
-﻿using HarryPotterPotions.Core.Interfaces;
+﻿using PotterPotions.Core.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace HarryPotterPotions.Core.Services
+namespace PotterPotions.Core.Services
 {
     public class SettingsService : ISettingsService
     {

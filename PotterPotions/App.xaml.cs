@@ -1,9 +1,9 @@
-﻿using HarryPotterPotions.Services;
-using HarryPotterPotions.ViewModels;
+﻿using PotterPotions.Services;
+using PotterPotions.ViewModels;
 using Microsoft.Extensions.DependencyInjection;
 using SQLite;
 
-namespace HarryPotterPotions
+namespace PotterPotions
 {
     public partial class App : Application
     {

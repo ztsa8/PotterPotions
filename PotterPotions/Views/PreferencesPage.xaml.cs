@@ -1,7 +1,7 @@
-namespace HarryPotterPotions.Views;
-using HarryPotterPotions.Models;
-using HarryPotterPotions.Services;
-using HarryPotterPotions.ViewModels;
+namespace PotterPotions.Views;
+using PotterPotions.Models;
+using PotterPotions.Services;
+using PotterPotions.ViewModels;
 
 public partial class PreferencesPage : ContentPage
 {

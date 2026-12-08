@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace HarryPotterPotions.Core.Messages
+namespace PotterPotions.Core.Messages
 {
     public class GlobalFontSizeChangedMessage
     {

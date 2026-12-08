@@ -1,6 +1,6 @@
-﻿using HarryPotterPotions.Views;
+﻿using PotterPotions.Views;
 
-namespace HarryPotterPotions
+namespace PotterPotions
 {
     public partial class AppShell : Shell
     {

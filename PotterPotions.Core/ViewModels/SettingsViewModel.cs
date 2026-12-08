@@ -6,7 +6,7 @@ using CommunityToolkit.Mvvm.Input;
 using Microsoft.Maui.Storage;
 
 
-namespace HarryPotterPotions.Core.ViewModels
+namespace PotterPotions.Core.ViewModels
 {
     public partial class SettingsViewModel : ObservableObject
     {

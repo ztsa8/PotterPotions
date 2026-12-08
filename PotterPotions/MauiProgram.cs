@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Threading.Tasks;
-using HarryPotterPotions.Core.Services;
-using HarryPotterPotions.Core.ViewModels;
+using PotterPotions.Core.Services;
+using PotterPotions.Core.ViewModels;
 using Microsoft.Extensions.Logging;
 
-namespace HarryPotterPotions
+namespace PotterPotions
 {
     public static class MauiProgram
     {

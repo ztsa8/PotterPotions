@@ -1,8 +1,0 @@
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_PotterPotions.Tests
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\bin\Debug\net10.0\CoverletSourceRootsMapping_PotterPotions.Tests
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\obj\Debug\net10.0\PotterPotions.Tests.csproj.AssemblyReference.cache
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\obj\Debug\net10.0\PotterPotions.Tests.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\obj\Debug\net10.0\PotterPotions.Tests.AssemblyInfoInputs.cache
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\obj\Debug\net10.0\PotterPotions.Tests.AssemblyInfo.cs
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\obj\Debug\net10.0\PotterPotions.Tests.csproj.CoreCompileInputs.cache
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions.Tests\obj\Debug\net10.0\PotterPotions.Tests.sourcelink.json

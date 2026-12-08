@@ -1,10 +1,10 @@
 using Microsoft.Maui.Controls;
-using HarryPotterPotions.Core.ViewModels;
+using PotterPotions.Core.ViewModels;
 using System.Collections.ObjectModel;
 
 
 
-namespace HarryPotterPotions.Views;
+namespace PotterPotions.Views;
 
 
 public partial class FavouritesPage : ContentPage

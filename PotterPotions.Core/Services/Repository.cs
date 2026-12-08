@@ -1,6 +1,6 @@
 ﻿
 using CommunityToolkit.Mvvm.ComponentModel;
-using HarryPotterPotions.Models;
+using PotterPotions.Models;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -10,7 +10,7 @@ using System.Runtime.CompilerServices;
 using System.Text;
 
 
-namespace HarryPotterPotions.Services
+namespace PotterPotions.Services
 {
     public class Repository
     {

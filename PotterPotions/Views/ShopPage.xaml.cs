@@ -1,8 +1,8 @@
-using HarryPotterPotions.Core.Models;
-using HarryPotterPotions.Core.Services;
-using HarryPotterPotions.Core.ViewModels;
+using PotterPotions.Core.Models;
+using PotterPotions.Core.Services;
+using PotterPotions.Core.ViewModels;
 
-namespace HarryPotterPotions.Views;
+namespace PotterPotions.Views;
 
 public partial class ShopPage : ContentPage
 {

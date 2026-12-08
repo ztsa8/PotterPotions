@@ -1,6 +1,0 @@
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions\obj\Debug\net10.0\PotterPotions.csproj.AssemblyReference.cache
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions\obj\Debug\net10.0\PotterPotions.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions\obj\Debug\net10.0\PotterPotions.AssemblyInfoInputs.cache
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions\obj\Debug\net10.0\PotterPotions.AssemblyInfo.cs
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions\obj\Debug\net10.0\PotterPotions.csproj.CoreCompileInputs.cache
-C:\Users\zanet\source\repos\PotterPotions\PotterPotions\obj\Debug\net10.0\PotterPotions.sourcelink.json

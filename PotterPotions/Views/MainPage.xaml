@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:Models="clr-namespace:HarryPotterPotions.Core.Models"
-             xmlns:ViewModels="clr-namespace:HarryPotterPotions.Core.ViewModels"
+             xmlns:Models="clr-namespace:PotterPotions.Core.Models"
+             xmlns:ViewModels="clr-namespace:PotterPotions.Core.ViewModels"
              x:Name="ThisMainPage"
-             x:Class="HarryPotterPotions.Views.MainPage"
+             x:Class="PotterPotions.Views.MainPage"
              x:DataType="ViewModels:PotionsViewModel"
              Title="Search Potions">
 
