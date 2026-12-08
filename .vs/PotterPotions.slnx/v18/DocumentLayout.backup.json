@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions.core\\potterpotions.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6D1FAAB6-4819-46B4-9D30-BD6CB2DC4201}|PotterPotions.Core\\PotterPotions.Core.csproj|solutionrelative:potterpotions.core\\potterpotions.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\shoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\shoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\preferencespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\preferencespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\favouritespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\favouritespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|c:\\users\\zanet\\source\\repos\\potterpotions\\potterpotions\\views\\cartpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F8BC6106-8BF2-3363-0593-CE218FA887E1}|PotterPotions\\PotterPotions.csproj|solutionrelative:potterpotions\\views\\cartpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:960203781:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PotterPotions.Core",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
+              "RelativeDocumentMoniker": "PotterPotions.Core\\PotterPotions.Core.csproj",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
+              "RelativeToolTip": "PotterPotions.Core\\PotterPotions.Core.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T10:28:31.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShopPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\ShopPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\ShopPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\ShopPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\ShopPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T10:18:14.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PreferencesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\PreferencesPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\PreferencesPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\PreferencesPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\PreferencesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T10:18:12.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\MainPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T10:18:11.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FavouritesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\FavouritesPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\FavouritesPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\FavouritesPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\FavouritesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T10:18:10.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\CartPage.xaml",
+              "RelativeDocumentMoniker": "PotterPotions\\Views\\CartPage.xaml",
+              "ToolTip": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions\\Views\\CartPage.xaml",
+              "RelativeToolTip": "PotterPotions\\Views\\CartPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T10:18:04.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

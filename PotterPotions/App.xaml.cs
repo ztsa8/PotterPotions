@@ -1,5 +1,5 @@
-﻿using PotterPotions.Services;
-using PotterPotions.ViewModels;
+﻿using PotterPotions.Core.Services;
+using PotterPotions.Core.ViewModels;
 using Microsoft.Extensions.DependencyInjection;
 using SQLite;
 

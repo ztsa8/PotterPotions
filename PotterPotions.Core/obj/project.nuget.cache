@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "javcOYHVO74=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zanet\\source\\repos\\PotterPotions\\PotterPotions.Core\\PotterPotions.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zanet\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "C:\\Users\\zanet\\.nuget\\packages\\microsoft.maui.essentials\\10.0.20\\microsoft.maui.essentials.10.0.20.nupkg.sha512",
+    "C:\\Users\\zanet\\.nuget\\packages\\microsoft.maui.graphics\\10.0.20\\microsoft.maui.graphics.10.0.20.nupkg.sha512",
+    "C:\\Users\\zanet\\.nuget\\packages\\sourcegear.sqlite3\\3.53.3\\sourcegear.sqlite3.3.53.3.nupkg.sha512",
+    "C:\\Users\\zanet\\.nuget\\packages\\sqlite-net-pcl\\1.11.285\\sqlite-net-pcl.1.11.285.nupkg.sha512",
+    "C:\\Users\\zanet\\.nuget\\packages\\sqlitepclraw.core\\3.0.3\\sqlitepclraw.core.3.0.3.nupkg.sha512",
+    "C:\\Users\\zanet\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\3.0.3\\sqlitepclraw.provider.e_sqlite3.3.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

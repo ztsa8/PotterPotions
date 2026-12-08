@@ -2,8 +2,8 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="PotterPotions.Views.FavouritesPage"
-             xmlns:viewmodel="clr-namespace:PotterPotions.Core.ViewModels"
-             xmlns:model="clr-namespace:PotterPotions.Core.Models"
+             xmlns:viewmodel="clr-namespace:PotterPotions.Core.ViewModels;assembly=PotterPotions.Core"
+             xmlns:model="clr-namespace:PotterPotions.Core.Models;assembly=PotterPotions.Core"
              x:DataType="viewmodel:FavouritesViewModel"
              x:Name="ThisFavouritesPage"
              Title="Saved Potion Recipes">
