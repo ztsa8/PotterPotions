@@ -66,24 +66,6 @@ namespace PotterPotions.Core.Services
 
         //Methods for ShoppingCart
 
-        public void AddItemToShoppingCart(Ingredient ingredient)
-        {
-
-            CartItem cartItem = ShoppingCart.FirstOrDefault(cartItem => cartItem.IngredientName == ingredient.Name);
-
-            if (cartItem is not null)
-            {
-                cartItem.Quantity++;
-            }
-            else
-            {
-                string ingredientName = ingredient.Name;
-                int ingredientPrice = ingredient.Price;
-                CartItem newCartItem = new CartItem(ingredientName, 1, ingredientPrice);
-                ShoppingCart.Add(newCartItem);
-            }
-        }
-
 
         public void AddOrUpdateShoppingCartItem(Ingredient ingredient)
         {
@@ -111,10 +93,16 @@ namespace PotterPotions.Core.Services
             return cartItem;
         }
 
+        //if CartItem is null, then there is no item in the shopping cart for that ingredient yet, so we can create a new one.
         public void AddItemToShoppingCart(CartItem newCartItem)
         {
             ShoppingCart.Add(newCartItem);        
         }
+
+
+
+
+
 
         public void IncrementShoppingCartItem(CartItem item)
         {
