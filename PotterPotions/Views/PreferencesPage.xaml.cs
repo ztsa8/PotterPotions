@@ -1,7 +1,9 @@
+
+using PotterPotions.Core.Models;
+using PotterPotions.Core.Services;
+using PotterPotions.Core.ViewModels;
+
 namespace PotterPotions.Views;
-using PotterPotions.Models;
-using PotterPotions.Services;
-using PotterPotions.ViewModels;
 
 public partial class PreferencesPage : ContentPage
 {
