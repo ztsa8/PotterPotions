@@ -63,8 +63,19 @@ namespace PotterPotions.Core.Services
         }
 
 
+        //Methods for List Ingredients
+        public void AddIngredient(Ingredient ingredient)
+        {
+            Ingredients.Add(ingredient);
+        }
 
-        //Methods for ShoppingCart
+        public List<Ingredient> GetAllIngredients()
+        {
+            return Ingredients;
+        }
+
+
+        //Methods for Observable Collection ShoppingCart
 
 
         public void AddOrUpdateShoppingCartItem(Ingredient ingredient)
@@ -135,6 +146,13 @@ namespace PotterPotions.Core.Services
         }
 
 
+        public ObservableCollection<CartItem> GetAllCartItemsInShoppingCart()
+        {
+            // just returns the already existing observable collection
+            return ShoppingCart;
+        }
+
+
         //Methods for SavedPotionsToMake
         public void AddPotionToSavedPotionsToMake(Potion newPotion)
         {
@@ -144,6 +162,11 @@ namespace PotterPotions.Core.Services
         public void RemovePotionFromSavedPotionsToMake(Potion potionToRemove)
         {
             SavedPotionsToMake.Remove(potionToRemove);
+        }
+
+        public ObservableCollection<Potion> GetAllSavedPotionsToMake()
+        {
+            return SavedPotionsToMake;
         }
 
     }
