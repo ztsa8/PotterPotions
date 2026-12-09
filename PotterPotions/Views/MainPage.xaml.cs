@@ -7,7 +7,6 @@ namespace PotterPotions.Views
 {
     public partial class MainPage : ContentPage
     {
-        List<Potion> potions;
 
         public MainPage(PotionsViewModel vm)
         {

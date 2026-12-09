@@ -24,8 +24,6 @@ namespace PotterPotions.Core.Models
             get => IngredientPrice * _quantity;
         }
 
-        public bool PurchasedOrderStatus { get; set; } = false;
-
         [ObservableProperty]
         [NotifyPropertyChangedFor(nameof(Price))]
         private int _quantity;

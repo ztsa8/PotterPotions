@@ -86,7 +86,7 @@ namespace PotterPotions.Core.Services
             }
         }
 
-        private CartItem? FindShoppingCartItemIfExists(string ingredientName)
+        public CartItem? FindShoppingCartItemIfExists(string ingredientName)
         {
             // will return null if nothing is found that's why the return value is CartItem?
             CartItem cartItem = ShoppingCart.FirstOrDefault(cartItem => cartItem.IngredientName == ingredientName);
@@ -128,10 +128,6 @@ namespace PotterPotions.Core.Services
             }
         }
 
-        public void UpdateCartItemPurchaseStatusToTrue(CartItem item)
-        {
-            item.PurchasedOrderStatus = true;
-        }
 
         public void ClearShoppingCart()
         {
