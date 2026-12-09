@@ -1,12 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
              xmlns:models="clr-namespace:PotterPotions.Core.Models;assembly=PotterPotions.Core"
              xmlns:viewmodel="clr-namespace:PotterPotions.Core.ViewModels;assembly=PotterPotions.Core"
              x:Name="ThisMainPage"
              x:Class="PotterPotions.Views.MainPage"
              x:DataType="viewmodel:PotionsViewModel"
              Title="Search Potions">
+
+    <ContentPage.Behaviors>
+        <toolkit:EventToCommandBehavior
+        EventName="Appearing"
+        Command="{Binding AppearingCommand}"/>
+    </ContentPage.Behaviors>
 
     <ScrollView>
         <VerticalStackLayout
